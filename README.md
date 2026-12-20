@@ -68,4 +68,4 @@ sudo pmset -a disablesleep 0
 
 ## License
 
-本项目采用 [MIT License](LICENSE) 开源。
+本项目采用 [MITNC-1.0](LICENSE) 开源。
